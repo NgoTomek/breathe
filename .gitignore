@@ -1,0 +1,13 @@
+# build output (contains local file paths and signed packages)
+bin/
+*.prg
+*.iq
+*.debug.xml
+
+# signing keys: never commit
+*.der
+*.pem
+*.key
+developer_key*
+
+.DS_Store

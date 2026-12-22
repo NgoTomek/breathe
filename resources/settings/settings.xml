@@ -1,0 +1,47 @@
+<settings>
+    <!--
+      Connect IQ App Settings, edited in Garmin Connect Mobile / the Connect IQ
+      app store device-settings screen. Each <setting> binds a UI control to a
+      property declared in properties.xml (via @Properties.<id>). The labels
+      and prompts reference string resources added in strings.xml.
+
+      These are *defaults / preferences* only. The in-app Menu2 flow still works
+      exactly as before; nothing here drives navigation. The Settings helper
+      reads these with safe fallbacks, and Storage-based pace still takes
+      precedence so an in-app "My pace" choice is never clobbered.
+    -->
+
+    <!-- Default goal preselected for a session. Enum: calm / focus / sleep. -->
+    <setting propertyKey="@Properties.defaultGoal" title="@Strings.SettingDefaultGoalTitle" prompt="@Strings.SettingDefaultGoalPrompt">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.GoalCalm</listEntry>
+            <listEntry value="1">@Strings.GoalFocus</listEntry>
+            <listEntry value="2">@Strings.GoalSleep</listEntry>
+        </settingConfig>
+    </setting>
+
+    <!-- Default session length in seconds. Enum: 60 / 180 / 300. -->
+    <setting propertyKey="@Properties.defaultLength" title="@Strings.SettingDefaultLengthTitle" prompt="@Strings.SettingDefaultLengthPrompt">
+        <settingConfig type="list">
+            <listEntry value="60">@Strings.Length1Min</listEntry>
+            <listEntry value="180">@Strings.Length3Min</listEntry>
+            <listEntry value="300">@Strings.Length5Min</listEntry>
+        </settingConfig>
+    </setting>
+
+    <!-- Manual Calm pace in breaths per minute (4.5 .. 6.5). Float numeric. -->
+    <setting propertyKey="@Properties.manualPaceBpm" title="@Strings.SettingManualPaceTitle" prompt="@Strings.SettingManualPacePrompt">
+        <settingConfig type="numeric" min="4" max="7" errorMessage="@Strings.SettingManualPaceError" />
+    </setting>
+
+    <!-- Master haptics toggle. When off, Cues never vibrate. -->
+    <setting propertyKey="@Properties.hapticsEnabled" title="@Strings.SettingHapticsTitle" prompt="@Strings.SettingHapticsPrompt">
+        <settingConfig type="boolean" />
+    </setting>
+
+    <!-- Eyes-closed mode: the session shows only the orb and is haptic-led. -->
+    <setting propertyKey="@Properties.eyesClosed" title="@Strings.SettingEyesClosedTitle" prompt="@Strings.SettingEyesClosedPrompt">
+        <settingConfig type="boolean" />
+    </setting>
+
+</settings>

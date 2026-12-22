@@ -1,0 +1,26 @@
+<strings>
+    <string id="AppName">Resonance</string>
+
+    <!-- App Settings (Garmin Connect Mobile) labels -->
+    <string id="SettingDefaultGoalTitle">Default goal</string>
+    <string id="SettingDefaultGoalPrompt">Goal preselected when you open the app</string>
+    <string id="GoalCalm">Calm (coherence)</string>
+    <string id="GoalFocus">Focus (box 4-4-4-4)</string>
+    <string id="GoalSleep">Sleep (4-7-8)</string>
+
+    <string id="SettingDefaultLengthTitle">Default length</string>
+    <string id="SettingDefaultLengthPrompt">Default session length</string>
+    <string id="Length1Min">1 minute</string>
+    <string id="Length3Min">3 minutes</string>
+    <string id="Length5Min">5 minutes</string>
+
+    <string id="SettingManualPaceTitle">Calm pace (breaths/min)</string>
+    <string id="SettingManualPacePrompt">Manual coherence pace, 4.5 to 6.5 breaths per minute</string>
+    <string id="SettingManualPaceError">Enter a value from 4.5 to 6.5</string>
+
+    <string id="SettingHapticsTitle">Haptics</string>
+    <string id="SettingHapticsPrompt">Vibrate to guide each breath phase</string>
+
+    <string id="SettingEyesClosedTitle">Eyes-closed mode</string>
+    <string id="SettingEyesClosedPrompt">Show only the orb and guide by vibration</string>
+</strings>

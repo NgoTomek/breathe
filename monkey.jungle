@@ -1,0 +1,5 @@
+# Build configuration for the Breathe app.
+project.manifest = manifest.xml
+
+base.sourcePath = source
+base.resourcePath = resources

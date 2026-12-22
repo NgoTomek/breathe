@@ -1,0 +1,25 @@
+<properties>
+    <!--
+      Application properties backing the App Settings UI (settings.xml).
+      Each id is read at runtime via Toybox.Application.Properties.getValue(id).
+      The values here are the on-device defaults until the user changes them in
+      Garmin Connect Mobile.
+
+      Keep these ids in sync with Settings.mc (KEY_DEFAULT_GOAL, etc.).
+    -->
+
+    <!-- 0 = calm, 1 = focus, 2 = sleep -->
+    <property id="defaultGoal" type="number">0</property>
+
+    <!-- session length in seconds: 60 / 180 / 300 -->
+    <property id="defaultLength" type="number">180</property>
+
+    <!-- Calm pace in breaths/min; clamped to 4.5..6.5 by the Settings helper -->
+    <property id="manualPaceBpm" type="float">5.5</property>
+
+    <!-- master haptics switch -->
+    <property id="hapticsEnabled" type="boolean">true</property>
+
+    <!-- eyes-closed mode: orb only, haptic-led (no on-screen numbers) -->
+    <property id="eyesClosed" type="boolean">false</property>
+</properties>
